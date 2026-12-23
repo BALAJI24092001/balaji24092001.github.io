@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -42,5 +43,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Unless Settings > Pages > Source is "GitHub Actions", GitHub also publishes the raw source on every push.
+      # Let that finish first, so the built site is the one that stays. Remove this step once the setting is changed.
+      - timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          running='[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length'
+          until [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA" --jq "$running")" = 0 ]; do sleep 5; done
       - id: deployment
         uses: actions/deploy-pages@v5
