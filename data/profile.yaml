@@ -1,0 +1,113 @@
+# Everything on the home page comes from this file. Edit here, not in the templates.
+name: Balaji Vara Prasad Dega
+short: Balaji
+role: M.Tech AI · IIT Patna
+location: Patna, India
+email: dbalajivaraprasad@gmail.com
+resume: Resume.pdf
+
+headline: Statistics-first machine learning, built to be trusted.
+intro: >-
+  I'm an M.Tech student in Artificial Intelligence at IIT Patna with five years of
+  statistics behind me. I work where rigorous inference meets modern deep learning —
+  medical imaging, causal questions in clinical data, and agentic systems that
+  explain their own decisions.
+
+# Shown in the hero's terminal card.
+gate_2025: {ST: 174, DA: 178}
+cgpa: 8.38
+
+stats:
+  - value: "AIR 174"
+    label: GATE 2025 · Statistics
+  - value: "AIR 178"
+    label: GATE 2025 · Data Science & AI
+  - value: "0.847"
+    label: Mean AUROC, CheXNet
+  - value: "8.38"
+    label: CGPA, Int. M.Sc.
+
+about:
+  - >-
+    My path into AI started with probability, not code. An integrated master's in
+    Statistics at Pondicherry University taught me to ask what a model's output
+    actually means — and how sure we can be about it.
+  - >-
+    At GSK I applied that mindset to clinical research: causal inference and
+    survival analysis under competing risks, where a careless assumption changes
+    the conclusion. Now at IIT Patna I'm going deeper into deep learning and
+    agentic AI, and I write about what I learn on The Tensor Tribune.
+
+focus:
+  - Deep Learning
+  - Causal Inference
+  - Survival Analysis
+  - Agentic AI
+  - Medical Imaging
+
+experience:
+  - company: GlaxoSmithKline (GSK)
+    role: Research Intern
+    period: Jan 2024 — Jul 2024
+    location: Bangalore, India
+    points:
+      - Researched causal inference methods to establish relationships between treatment and outcome in the presence of competing risks, improving the reliability of conclusions drawn from clinical data.
+      - Applied advanced survival-analysis techniques for competing risks so survival outcomes are interpreted correctly when several outcomes are possible.
+    tags: [Causal Inference, Survival Analysis, Clinical Data]
+
+projects:
+  - title: AutoGrader
+    subtitle: Agentic AI-based C program evaluator
+    year: "2026"
+    metric: "ASan · UBSan"
+    points:
+      - Agentic runner that compiles and executes C submissions under execution limits, checking compiler warnings and runtime issues.
+      - Static analysis with GCC, cppcheck and lizard for structure and function-level complexity.
+      - AddressSanitizer and UBSan checks for memory safety and undefined behaviour, combined into weighted, evidence-based feedback.
+    tags: [Python, GCC, cppcheck, lizard, UBSan]
+  - title: Thoracic Disease Detection
+    subtitle: CheXNet re-implemented in PyTorch
+    year: "2025"
+    metric: "0.847 AUROC"
+    points:
+      - Takes a chest X-ray and outputs the probability of each of 14 thoracic diseases with a likelihood map of pathologies.
+      - Proposed an improved model reaching a mean AUROC of 0.847 versus 0.841 for the original CheXNet.
+    tags: [PyTorch, CheXNet, Deep Learning, Computer Vision]
+
+education:
+  - school: Indian Institute of Technology, Patna
+    degree: M.Tech, Artificial Intelligence
+    period: 2026 — 2028
+    note: Pursuing
+  - school: Pondicherry University, Puducherry
+    degree: 5-Year Integrated Master's, Statistics
+    period: 2019 — 2024
+    note: "CGPA 8.38 / 10"
+
+skills:
+  - group: Languages
+    items: [Python, R, SQL]
+  - group: ML & Libraries
+    items: [PyTorch, NumPy, CNNs, MobileNetV2, YAMNet]
+  - group: Statistics
+    items: [Causal Inference, Survival Analysis, Bayesian Methods]
+  - group: Data & Tools
+    items: [MySQL, Git, GitHub, VS Code, Neovim]
+
+achievements:
+  - title: GATE 2025 — Statistics (ST)
+    detail: All-India Rank 174
+  - title: GATE 2025 — Data Science & AI (DA)
+    detail: 99.69 percentile · All-India Rank 178 of 75,854 candidates
+
+social:
+  - name: GitHub
+    url: https://github.com/BALAJI24092001
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/balaji24092001/
+  - name: Kaggle
+    url: https://www.kaggle.com/balajivaraprasad
+  - name: Substack
+    url: https://thetensortribune.substack.com/
+  - name: X
+    url: https://x.com/BALAJI240901
